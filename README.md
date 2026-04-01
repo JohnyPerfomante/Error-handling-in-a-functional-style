@@ -1,1 +1,1 @@
-# Error-handling-in-a-functional-style
+# Завдання виконав студент групи ІПЗ-2СК Онищенко Артем
